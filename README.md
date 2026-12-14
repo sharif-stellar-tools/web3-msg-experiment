@@ -38,3 +38,8 @@ We welcome contributions from the community! Please read our [Contributing Guide
 
 ## 📄 License
 This project is licensed under the MIT License. See the LICENSE file for more details.
+
+## Documentation
+
+- [Protocol Specification](docs/PROTOCOL_SPEC.md)
+- [Security Model](docs/SECURITY_MODEL.md)
